@@ -89,30 +89,16 @@
     {
       "id": 4,
       "difficulty": "medium",
-      "from_name": "Parcelwing Delivery",
-      "from_address": "tracking@parcelwing-redelivery.example",
-      "subject": "Delivery failed: $1.95 redelivery fee",
-      "body": "We could not deliver your package because the address was incomplete. Pay the $1.95 fee today to avoid return to sender.\n\nSchedule redelivery at parcelwing.example",
-      "links": [
-        {
-          "text": "parcelwing.example",
-          "url": "https://parcelwing-redelivery.example/pay"
-        }
-      ],
+      "from_name": "Casey Morgan",
+      "from_address": "casey.sublets@quickmail.example",
+      "subject": "Room near campus, $650 a month",
+      "body": "Hi! The room is still available. I'm traveling, so I can't show it in person, but four other people want it. Pay the $300 deposit today and I'll mail you the keys.\n\nHold the room at nestfinder.example",
+      "links": [{"text": "nestfinder.example", "url": "https://nestfinder-holds.example/pay"}],
       "is_phishing": true,
       "clues": [
-        {
-          "skill": "link",
-          "text": "The link text says parcelwing.example, but it goes to parcelwing-redelivery.example."
-        },
-        {
-          "skill": "request",
-          "text": "A tiny fee is a way to collect card details."
-        },
-        {
-          "skill": "pressure",
-          "text": "It says to pay today, and gives no tracking number to check."
-        }
+        {"skill": "request", "text": "It asks for a deposit before you can see the room."},
+        {"skill": "link", "text": "The link text says nestfinder.example, but it goes to nestfinder-holds.example."},
+        {"skill": "pressure", "text": "It says four other people want the room and you have to pay today."}
       ]
     },
     {
