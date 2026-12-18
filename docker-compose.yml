@@ -1,0 +1,29 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: tutor
+      POSTGRES_PASSWORD: local-only
+      POSTGRES_DB: tutor
+    volumes:
+      - tutor-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U tutor"]
+      interval: 3s
+      retries: 20
+  web:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      DATABASE_URL: postgresql://tutor:local-only@db:5432/tutor
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      AI_MODEL: ${AI_MODEL:-}
+      MAX_AI_CALLS_PER_DAY: ${MAX_AI_CALLS_PER_DAY:-300}
+    volumes:
+      - ./eval:/code/eval
+    depends_on:
+      db:
+        condition: service_healthy
+volumes:
+  tutor-data:

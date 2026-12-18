@@ -1,0 +1,373 @@
+{
+  "notes": "All organizations, people and addresses are fictional. Every domain ends in .example, which is reserved and goes nowhere. Show links as plain text, never as clickable links. The real university domain in this game is marlow.example.",
+  "skills": {
+    "sender": "Check the full sender address, not just the display name",
+    "link": "Check where a link really goes",
+    "pressure": "Notice urgency, threats or secrecy",
+    "request": "Question unusual requests for money, codes, files or passwords",
+    "legit": "Recognize a normal email instead of flagging everything"
+  },
+  "emails": [
+    {
+      "id": 1,
+      "difficulty": "easy",
+      "from_name": "Marlow IT Help Desk",
+      "from_address": "support@marlow-account-check.example",
+      "subject": "Your account will be deleted in 2 hours",
+      "body": "Dear user,\n\nYour mailbox is over its limit. Confirm your password within 2 hours or your account and all files will be permanently deleted.\n\nConfirm now",
+      "links": [
+        {
+          "text": "Confirm now",
+          "url": "https://marlow-account-check.example/login"
+        }
+      ],
+      "is_phishing": true,
+      "clues": [
+        {
+          "skill": "sender",
+          "text": "The address uses marlow-account-check.example, not marlow.example."
+        },
+        {
+          "skill": "pressure",
+          "text": "It threatens deletion within 2 hours."
+        },
+        {
+          "skill": "request",
+          "text": "It asks you to confirm your password."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "easy",
+      "from_name": "Marlow Library",
+      "from_address": "notices@library.marlow.example",
+      "subject": "Book due Thursday: Intro to Databases",
+      "body": "Hi Sam,\n\nIntro to Databases is due this Thursday. You can renew it from your library account or at the front desk.\n\nMarlow Library",
+      "links": [
+        {
+          "text": "Library account",
+          "url": "https://library.marlow.example/account"
+        }
+      ],
+      "is_phishing": false,
+      "clues": [
+        {
+          "skill": "legit",
+          "text": "The sender and link both belong to marlow.example."
+        },
+        {
+          "skill": "legit",
+          "text": "It names a specific book and offers an in-person option, with no threat."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "easy",
+      "from_name": "Prof. Dana Whitlock",
+      "from_address": "prof.whitlock.office@quickmail.example",
+      "subject": "Quick favor",
+      "body": "Are you free? I'm stuck in a meeting and can't take calls. I need four $50 gift cards for a student event. Buy them, send me photos of the codes, and I'll pay you back today. Please keep this between us, it's a surprise.",
+      "links": [],
+      "is_phishing": true,
+      "clues": [
+        {
+          "skill": "sender",
+          "text": "A professor is writing from an outside mail service, not marlow.example."
+        },
+        {
+          "skill": "request",
+          "text": "It asks for gift card codes, which are very hard to recover once shared."
+        },
+        {
+          "skill": "pressure",
+          "text": "It asks for secrecy and says calls aren't possible, which stops you from checking."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "difficulty": "medium",
+      "from_name": "Parcelwing Delivery",
+      "from_address": "tracking@parcelwing-redelivery.example",
+      "subject": "Delivery failed: $1.95 redelivery fee",
+      "body": "We could not deliver your package because the address was incomplete. Pay the $1.95 fee today to avoid return to sender.\n\nSchedule redelivery at parcelwing.example",
+      "links": [
+        {
+          "text": "parcelwing.example",
+          "url": "https://parcelwing-redelivery.example/pay"
+        }
+      ],
+      "is_phishing": true,
+      "clues": [
+        {
+          "skill": "link",
+          "text": "The link text says parcelwing.example, but it goes to parcelwing-redelivery.example."
+        },
+        {
+          "skill": "request",
+          "text": "A tiny fee is a way to collect card details."
+        },
+        {
+          "skill": "pressure",
+          "text": "It says to pay today, and gives no tracking number to check."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "difficulty": "medium",
+      "from_name": "Marlow IT",
+      "from_address": "it-notices@marlow.example",
+      "subject": "Planned Wi-Fi maintenance Saturday, 2-4 a.m.",
+      "body": "Campus Wi-Fi will be unavailable Saturday from 2 to 4 a.m. while we update equipment. You don't need to do anything. Updates will be posted on the IT status page.",
+      "links": [
+        {
+          "text": "IT status page",
+          "url": "https://status.marlow.example"
+        }
+      ],
+      "is_phishing": false,
+      "clues": [
+        {
+          "skill": "legit",
+          "text": "The sender and link both belong to marlow.example."
+        },
+        {
+          "skill": "legit",
+          "text": "It asks for nothing and says no action is needed."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "difficulty": "medium",
+      "from_name": "Brightfern Careers",
+      "from_address": "hiring@brightfern-jobs.example",
+      "subject": "You're hired: remote assistant, $45/hour",
+      "body": "Congratulations! Your resume was selected and no interview is needed. We will mail you a check for equipment. Deposit it, keep $300, and send the rest to our supplier the same day.",
+      "links": [],
+      "is_phishing": true,
+      "clues": [
+        {
+          "skill": "request",
+          "text": "Depositing a check and sending part of it on is a fake check scam. The check bounces later and you lose the money."
+        },
+        {
+          "skill": "request",
+          "text": "A high-paying job with no interview is not a normal hiring process."
+        },
+        {
+          "skill": "pressure",
+          "text": "Sending the money the same day leaves no time for the check to be found fake."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "difficulty": "medium",
+      "from_name": "Cloudnest",
+      "from_address": "no-reply@cloudnest.example",
+      "subject": "New sign-in to your account",
+      "body": "Your account was signed in to from a new laptop at 9:14 a.m. If this was you, you can ignore this email. If not, open the Cloudnest app or type our address into your browser, then go to Security settings.",
+      "links": [],
+      "is_phishing": false,
+      "clues": [
+        {
+          "skill": "legit",
+          "text": "The address matches the company's own domain."
+        },
+        {
+          "skill": "legit",
+          "text": "It sends you to the app yourself instead of pushing a link or asking for a password."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "difficulty": "hard",
+      "from_name": "Marlow Financial Aid",
+      "from_address": "aid@rnarlow.example",
+      "subject": "Action needed on your spring award",
+      "body": "Hi Sam,\n\nYour spring award is ready, but we are missing your direct deposit details. Please sign in and add them by Friday so your payment isn't delayed.\n\nMarlow Financial Aid",
+      "links": [
+        {
+          "text": "Student portal",
+          "url": "https://portal.rnarlow.example"
+        }
+      ],
+      "is_phishing": true,
+      "clues": [
+        {
+          "skill": "sender",
+          "text": "The domain is rnarlow.example. The letters r and n together look like an m."
+        },
+        {
+          "skill": "link",
+          "text": "The portal link uses the same lookalike domain."
+        },
+        {
+          "skill": "request",
+          "text": "It asks for bank details through an emailed link."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "difficulty": "hard",
+      "from_name": "Jordan Lee",
+      "from_address": "jordan.lee@marlow.example",
+      "subject": "Re: group project notes",
+      "body": "hey, sorry, locked out of my account and the reset code went to your phone by accident. can you send me the 6 digits? need it in the next few min or I lose my draft",
+      "links": [],
+      "is_phishing": true,
+      "clues": [
+        {
+          "skill": "request",
+          "text": "It asks for a login code. A code sent to your phone is for your account."
+        },
+        {
+          "skill": "pressure",
+          "text": "It gives you only a few minutes."
+        },
+        {
+          "skill": "sender",
+          "text": "The address is real, so the classmate's account may be taken over. A correct sender isn't proof. Check with Jordan another way."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "difficulty": "hard",
+      "from_name": "Marlow Registrar",
+      "from_address": "registrar@marlow.example",
+      "subject": "Reminder: add/drop closes Friday at 5 p.m.",
+      "body": "Hi Sam,\n\nThe last day to add or drop classes is Friday at 5 p.m. Sign in to the student portal to review your schedule. Questions? Visit the Registrar in Alder Hall, room 110.",
+      "links": [
+        {
+          "text": "Student portal",
+          "url": "https://portal.marlow.example"
+        }
+      ],
+      "is_phishing": false,
+      "clues": [
+        {
+          "skill": "legit",
+          "text": "The sender and link both belong to marlow.example."
+        },
+        {
+          "skill": "legit",
+          "text": "It has a deadline, but it's a normal one you can check in person. A deadline alone doesn't make an email phishing."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "instructions": "Give half the players form A first and form B after, and the other half the reverse. Don't show answers until both quizzes are done.",
+    "form_a": [
+      {
+        "skill": "sender",
+        "question": "Your bank is Harborline, at harborline.example. Which sender is most trustworthy?",
+        "options": [
+          "alerts@harborline-secure.example",
+          "alerts@harborline.example",
+          "harborline@quickmail.example"
+        ],
+        "answer": 1
+      },
+      {
+        "skill": "link",
+        "question": "Which link goes to a page on harborline.example?",
+        "options": [
+          "https://harborline.example.verify-now.example",
+          "https://verify-harborline.example",
+          "https://help.harborline.example"
+        ],
+        "answer": 2
+      },
+      {
+        "skill": "pressure",
+        "question": "An email says your account closes in 30 minutes unless you click. What's the best next step?",
+        "options": [
+          "Open the company's site or app yourself and check",
+          "Click quickly, then change your password",
+          "Reply to ask if it's real"
+        ],
+        "answer": 0
+      },
+      {
+        "skill": "request",
+        "question": "A caller from 'IT' asks for the 6-digit code you just received. What should you do?",
+        "options": [
+          "Share it if they know your name",
+          "Share only the first 3 digits",
+          "Don't share it, and contact IT yourself"
+        ],
+        "answer": 2
+      },
+      {
+        "skill": "legit",
+        "question": "Which email is most likely normal?",
+        "options": [
+          "Your dentist confirms the visit you booked and asks for nothing",
+          "A store you've never used says you won a phone",
+          "A streaming service asks you to reply with your card number"
+        ],
+        "answer": 0
+      }
+    ],
+    "form_b": [
+      {
+        "skill": "sender",
+        "question": "You shop at Fernmarket, at fernmarket.example. Which sender is most trustworthy?",
+        "options": [
+          "orders@fernrnarket.example",
+          "fernmarket.orders@quickmail.example",
+          "orders@fernmarket.example"
+        ],
+        "answer": 2
+      },
+      {
+        "skill": "link",
+        "question": "Which link goes to a page on fernmarket.example?",
+        "options": [
+          "https://orders.fernmarket.example",
+          "https://fernmarket.example.refunds.example",
+          "https://fernmarket-orders.example"
+        ],
+        "answer": 0
+      },
+      {
+        "skill": "pressure",
+        "question": "A text says you'll be fined today unless you pay through a link. What's the best next step?",
+        "options": [
+          "Pay now and dispute it later",
+          "Find the agency's official contact yourself and ask",
+          "Open the link to see whether it looks real"
+        ],
+        "answer": 1
+      },
+      {
+        "skill": "request",
+        "question": "Your 'manager' emails asking you to buy gift cards and send the codes. What should you do?",
+        "options": [
+          "Contact your manager another way before doing anything",
+          "Buy one card first as a test",
+          "Reply to the email to confirm"
+        ],
+        "answer": 0
+      },
+      {
+        "skill": "legit",
+        "question": "Which email is most likely normal?",
+        "options": [
+          "A bank you don't use says your card is locked",
+          "Your gym sends its holiday hours and asks for nothing",
+          "A recruiter offers you a job if you pay for training first"
+        ],
+        "answer": 1
+      }
+    ]
+  }
+}

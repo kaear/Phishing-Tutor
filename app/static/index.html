@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Phishing Awareness Tutor</title>
+  <meta name="description" content="Practice spotting phishing emails and get feedback on your reasoning.">
+  <link rel="icon" href="/static/icon.png" type="image/png">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="top">
+    <p class="brand">Phishing Awareness Tutor</p>
+    <ol class="steps" aria-label="Progress">
+      <li data-step="pre">First quiz</li>
+      <li data-step="emails">Inbox</li>
+      <li data-step="post">Second quiz</li>
+      <li data-step="done">Results</li>
+    </ol>
+  </header>
+  <main id="app" tabindex="-1"></main>
+  <p id="status" class="status" role="alert"></p>
+  <noscript>This game needs JavaScript turned on.</noscript>
+  <script src="/static/app.js" type="module"></script>
+</body>
+</html>
