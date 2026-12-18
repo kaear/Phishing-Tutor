@@ -17,7 +17,7 @@ services:
       - "127.0.0.1:8000:8000"
     environment:
       DATABASE_URL: postgresql://tutor:local-only@db:5432/tutor
-      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
       AI_MODEL: ${AI_MODEL:-}
       MAX_AI_CALLS_PER_DAY: ${MAX_AI_CALLS_PER_DAY:-300}
     volumes:

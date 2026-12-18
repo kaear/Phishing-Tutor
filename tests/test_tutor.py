@@ -1,3 +1,4 @@
+import httpx
 import pytest
 
 from app import tutor
@@ -49,6 +50,23 @@ def test_game_survives_ai_failure(monkeypatch):
     def broken(*_args):
         raise TimeoutError
 
-    monkeypatch.setenv("ANTHROPIC_API_KEY", "test")
+    monkeypatch.setenv("GEMINI_API_KEY", "test")
     monkeypatch.setattr(tutor, "ai_grade", broken)
     assert tutor.grade(PHISH, True, "password").source == "keyword"
+
+
+def test_gemini_request_and_reply(monkeypatch):
+    sent = {}
+
+    def fake_post(url, headers, json, timeout):
+        sent.update(url=url, headers=headers, body=json)
+        reply = {"candidates": [{"content": {"parts": [
+            {"text": "thinking", "thought": True},
+            {"text": '```json\n{"clues_found": [0], "feedback": "Good eye."}\n```'}]}}]}
+        return httpx.Response(200, json=reply, request=httpx.Request("POST", url))
+
+    monkeypatch.setenv("GEMINI_API_KEY", "test")
+    monkeypatch.setattr(httpx, "post", fake_post)
+    result = tutor.ai_grade(PHISH, True, "wrong address")
+    assert (result.clues_found, result.feedback, result.source) == ([0], "Good eye.", "ai")
+    assert sent["headers"] == {"x-goog-api-key": "test"} and "test" not in sent["url"]

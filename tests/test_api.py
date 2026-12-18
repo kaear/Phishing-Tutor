@@ -68,7 +68,7 @@ def test_refresh_keeps_progress(client):
 
 
 def test_daily_ai_limit(client, monkeypatch):
-    monkeypatch.setenv("ANTHROPIC_API_KEY", "test")
+    monkeypatch.setenv("GEMINI_API_KEY", "test")
     monkeypatch.setenv("MAX_AI_CALLS_PER_DAY", "1")
     monkeypatch.setattr(tutor, "ai_grade", lambda *_: tutor.Grade([0], "Good eye.", "ai"))
     url = start(client)

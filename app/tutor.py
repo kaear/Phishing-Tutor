@@ -2,7 +2,7 @@
 
 Two graders share one interface, so they can be compared in scripts/evaluate.py:
   - keyword_grade: simple word matching. Free, works offline, and is the baseline.
-  - ai_grade: asks a Claude model which clues the player noticed.
+  - ai_grade: asks Google's Gemini which clues the player noticed.
 
 The server, not the AI, decides whether the verdict is right. The AI only judges
 the explanation and writes the feedback.
@@ -13,9 +13,11 @@ import os
 import re
 from dataclasses import dataclass
 
+import httpx
+
 log = logging.getLogger(__name__)
 
-MODEL = os.getenv("AI_MODEL") or "claude-haiku-5-5"
+MODEL = os.getenv("AI_MODEL") or "gemini-3.5-flash-lite"
 
 SYSTEM_PROMPT = """You are a friendly tutor teaching college students to spot phishing emails.
 You will receive an email, its answer key, the student's verdict, and the student's explanation.
@@ -109,20 +111,24 @@ def parse_reply(text: str, clue_count: int) -> tuple[list[int], str]:
 
 
 def ai_available() -> bool:
-    return bool(os.getenv("ANTHROPIC_API_KEY"))
+    return bool(os.getenv("GEMINI_API_KEY"))
 
 
 def ai_grade(email: dict, said_phishing: bool, explanation: str) -> Grade:
-    import anthropic
-
-    client = anthropic.Anthropic(timeout=20, max_retries=1)
-    reply = client.messages.create(
-        model=MODEL,
-        max_tokens=1000,
-        system=SYSTEM_PROMPT,
-        messages=[{"role": "user", "content": build_user_message(email, said_phishing, explanation)}],
+    reply = httpx.post(
+        f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent",
+        headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]},
+        json={
+            "systemInstruction": {"parts": [{"text": SYSTEM_PROMPT}]},
+            "contents": [{"role": "user", "parts": [
+                {"text": build_user_message(email, said_phishing, explanation)}]}],
+        },
+        timeout=30,
     )
-    text = "".join(block.text for block in reply.content if block.type == "text")
+    reply.raise_for_status()
+    candidates = reply.json().get("candidates") or [{}]
+    parts = candidates[0].get("content", {}).get("parts", [])
+    text = "".join(part.get("text", "") for part in parts if not part.get("thought"))
     found, feedback = parse_reply(text, len(email["clues"]))
     return Grade(found, feedback, "ai")
 

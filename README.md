@@ -9,7 +9,7 @@ A web game that teaches people to spot phishing emails. Players read 10 emails, 
 ```
 Browser (HTML, CSS, JavaScript)
    |  JSON
-FastAPI server (Python) ---- Claude API: which clues did the player notice?
+FastAPI server (Python) ---- Gemini API: which clues did the player notice?
    |                         (falls back to word matching if unavailable)
 PostgreSQL: sessions, quiz answers, email answers
 ```
@@ -39,7 +39,7 @@ uvicorn app.main:app --reload
 
 Open http://localhost:8000. API docs are at http://localhost:8000/docs.
 
-**Turn on AI feedback:** copy `.env.example` to `.env`, add your Anthropic API key, and restart. AI calls cost money on your API account. Without a key, the game still works using word matching.
+**Turn on AI feedback:** copy `.env.example` to `.env`, add a Gemini API key from https://aistudio.google.com, and restart. On Gemini's free tier, Google may use what players type to improve its products. Without a key, the game still works using word matching.
 
 ## Test it
 
@@ -58,7 +58,7 @@ Label them all before running the graders, so their answers don't influence your
 
 ```
 python -m scripts.evaluate        # word matching only, free
-python -m scripts.evaluate --ai   # compare with the AI, 30 API calls
+python -m scripts.evaluate --ai   # compare with the AI, takes a few minutes
 ```
 
 - **Exact match:** how often the grader found exactly the clues you did

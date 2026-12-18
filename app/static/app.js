@@ -94,7 +94,7 @@ function startScreen() {
       el("ul", { class: "list" },
         el("li", {}, "A 5-question quiz before and after shows what you learned."),
         el("li", {}, "Every company, person and link is made up."),
-        el("li", {}, "Your answers are saved without your name and may be sent to an AI service for feedback. Please don't type personal details."))),
+        el("li", {}, "Your answers are saved without your name and may be sent to Google's Gemini AI for feedback. Google may use them to improve its products. Please don't type personal details."))),
     begin));
 }
 
