@@ -126,28 +126,19 @@
         }
       ]
     },
-    {
+        {
       "id": 6,
       "difficulty": "medium",
-      "from_name": "Brightfern Careers",
-      "from_address": "hiring@brightfern-jobs.example",
-      "subject": "You're hired: remote assistant, $45/hour",
-      "body": "Congratulations! Your resume was selected and no interview is needed. We will mail you a check for equipment. Deposit it, keep $300, and send the rest to our supplier the same day.",
-      "links": [],
+      "from_name": "Cloudnest Support",
+      "from_address": "support@cloudnest-alerts.example",
+      "subject": "Unusual sign-in activity",
+      "body": "We detected unusual activity in a recent sign-in to your Cloudnest account. You might be signing in from a new location, app or device.\n\nTo regain access, you'll need to confirm that the recent activity was yours.\n\nReset and confirm\n\nThanks,\nThe Cloudnest Support Team",
+      "links": [{"text": "Reset and confirm", "url": "https://cloudnest-login.verify-now.example"}],
       "is_phishing": true,
       "clues": [
-        {
-          "skill": "request",
-          "text": "Depositing a check and sending part of it on is a fake check scam. The check bounces later and you lose the money."
-        },
-        {
-          "skill": "request",
-          "text": "A high-paying job with no interview is not a normal hiring process."
-        },
-        {
-          "skill": "pressure",
-          "text": "Sending the money the same day leaves no time for the check to be found fake."
-        }
+        {"skill": "link", "text": "The link goes to verify-now.example, not cloudnest.example."},
+        {"skill": "sender", "text": "The address uses cloudnest-alerts.example, not the company's own cloudnest.example."},
+        {"skill": "pressure", "text": "It suggests you've lost access to your account, so you'll click without checking."}
       ]
     },
     {
