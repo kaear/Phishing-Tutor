@@ -1,31 +1,31 @@
 sample_id,email_id,verdict,explanation,human_clues
-1,1,phishing,"The address isn't the school's, it's some account-check site",
-2,1,phishing,"2 hours is way too short, they're trying to scare me",
-3,1,phishing,looks sketchy,
-4,1,real,"It says my mailbox is full, which happens a lot",
-5,2,real,It comes from the library's own marlow.example address and the link matches,
-6,2,real,It knows the exact book and I could just go to the front desk,
-7,2,phishing,Any email telling me to log in is suspicious,
-8,3,phishing,Professors don't ask students to buy gift cards,
-9,3,phishing,"He says keep it secret and that he can't talk, so I can't verify",
-10,3,phishing,"Not a university email, and she wants pictures of the codes",
-11,4,phishing,"The link says nestfinder but it opens a different site",
-12,4,phishing,"Why would I pay a deposit for a room I haven't seen",
-13,4,real,"$650 is a normal price and they sound friendly",
-14,5,real,"There's nothing to click or do, it's just an announcement",
-15,5,real,seems fine,
-16,5,phishing,2 a.m. is a weird time for maintenance,
-17,6,phishing,"The button goes to some verify-now site instead of Cloudnest",
-18,6,phishing,"It makes you think you're locked out so you panic and click",
-19,6,real,"Companies send sign-in alerts all the time",
-20,7,real,It tells me to go to the app myself rather than click something,
-21,7,phishing,New sign-in alerts are always fake,
-22,7,real,The sender is the actual cloudnest domain,
-23,8,phishing,marlow is spelled with an r and an n instead of an m,
-24,8,phishing,They shouldn't need my direct deposit info over email,
-25,8,real,It uses my name and comes from financial aid,
-26,9,phishing,"You should never give anyone a verification code, even a friend",
-27,9,phishing,"The address is Jordan's real one, but Jordan could have been hacked",
-28,9,real,I know Jordan and we do have a group project,
-29,10,real,"The portal link is on the school's domain, and Friday is a normal deadline I could check at the office",
-30,10,phishing,"It has a deadline, so it's trying to pressure me",
+1,1,phishing,"The address isn't the school's, it's some account-check site", 0
+2,1,phishing,"2 hours is way too short, they're trying to scare me", 1
+3,1,phishing,looks sketchy, none
+4,1,real,"It says my mailbox is full, which happens a lot", none
+5,2,real,It comes from the library's own marlow.example address and the link matches, 0
+6,2,real,It knows the exact book and I could just go to the front desk, 1
+7,2,phishing,Any email telling me to log in is suspicious, none
+8,3,phishing,Professors don't ask students to buy gift cards, 1
+9,3,phishing,"He says keep it secret and that he can't talk, so I can't verify", 2
+10,3,phishing,"Not a university email, and she wants pictures of the codes", 0;1
+11,4,phishing,"The link says nestfinder but it opens a different site", 1
+12,4,phishing,"Why would I pay a deposit for a room I haven't seen", 0
+13,4,real,"$650 is a normal price and they sound friendly", none
+14,5,real,"There's nothing to click or do, it's just an announcement", 1
+15,5,real,seems fine, none
+16,5,phishing,2 a.m. is a weird time for maintenance, none
+17,6,phishing,"The button goes to some verify-now site instead of Cloudnest", 0
+18,6,phishing,"It makes you think you're locked out so you panic and click", 2
+19,6,real,"Companies send sign-in alerts all the time", none
+20,7,real,It tells me to go to the app myself rather than click something, 1
+21,7,phishing,New sign-in alerts are always fake, none
+22,7,real,The sender is the actual cloudnest domain, 0
+23,8,phishing,marlow is spelled with an r and an n instead of an m, 0
+24,8,phishing,They shouldn't need my direct deposit info over email, 2
+25,8,real,It uses my name and comes from financial aid, none
+26,9,phishing,"You should never give anyone a verification code, even a friend", 0
+27,9,phishing,"The address is Jordan's real one, but Jordan could have been hacked", 2
+28,9,real,I know Jordan and we do have a group project, none
+29,10,real,"The portal link is on the school's domain, and Friday is a normal deadline I could check at the office", 0;1
+30,10,phishing,"It has a deadline, so it's trying to pressure me", none
