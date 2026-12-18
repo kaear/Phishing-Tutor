@@ -1,0 +1,222 @@
+{
+  "e784c49a36c6b725": {
+    "model": "gemini-3.5-flash-lite",
+    "explanation": "The address isn't the school's, it's some account-check site",
+    "clues_found": [
+      0
+    ],
+    "feedback": "Great job spotting that the sender address isn't legitimate! However, you missed that the email creates false urgency by threatening account deletion in just two hours. Next time, always check for panic-inducing deadlines designed to make you act without thinking."
+  },
+  "3bff61f75134332b": {
+    "model": "gemini-3.5-flash-lite",
+    "explanation": "2 hours is way too short, they're trying to scare me",
+    "clues_found": [
+      1
+    ],
+    "feedback": "Great job spotting the fake 2-hour deadline! You correctly noticed how it tried to scare you. However, you missed the suspicious sender address (support@marlow-account-check.example instead of the real company domain) and the request to confirm your password. Next time, always check the sender address and look for credential requests before clicking links."
+  },
+  "56e4168806220bdd": {
+    "model": "gemini-3.5-flash-lite",
+    "explanation": "looks sketchy",
+    "clues_found": [],
+    "feedback": "Great job identifying that this email is phishing! However, saying it \"looks sketchy\" is too vague. Next time, point out specific red flags like the urgent threat of account deletion in 2 hours or the suspicious sender address. Try to name the exact trick the attacker is using!"
+  },
+  "1f9aa3c4ece8a8b3": {
+    "model": "gemini-3.5-flash-lite",
+    "explanation": "It says my mailbox is full, which happens a lot",
+    "clues_found": [],
+    "feedback": "You noticed the email mentions a full mailbox. However, this email is actually a phishing attempt! The most important clue you missed is the urgent threat that your account will be deleted in just 2 hours, which is a scare tactic. Next time, always double-check the sender's address for unfamiliar domains."
+  },
+  "991bbea56bd36282": {
+    "model": "gemini-3.5-flash-lite",
+    "explanation": "It comes from the library's own marlow.example address and the link matches",
+    "clues_found": [
+      0
+    ],
+    "feedback": "Great job spotting that the sender address and link match the library's official domain! You also missed that it names a specific book and offers an in-person option with no threats (clue 1). Next time, check for specific details and safe alternatives like in-person options to confirm legitimacy."
+  },
+  "00f7889c7abeaffe": {
+    "model": "gemini-3.5-flash-lite",
+    "explanation": "It knows the exact book and I could just go to the front desk",
+    "clues_found": [
+      1
+    ],
+    "feedback": "Great job spotting that it names a specific book and offers an in-person option! You missed that the sender and link address safely match the official marlow.example domain. Next time, always check that the sender address and link URLs match the legitimate organization's domain."
+  },
+  "474d90a1a34cfd75": {
+    "model": "gemini-3.5-flash-lite",
+    "explanation": "Any email telling me to log in is suspicious",
+    "clues_found": [],
+    "feedback": "You were right to be cautious about login requests! However, this email is actually real. You missed that both the sender address and the link domain match the official library domain (marlow.example). Also, it mentions a specific book and offers an in-person option with no threats or urgency. Next time, always check the actual domain in the sender address and links to verify if it is legitimate."
+  },
+  "0c2b2bb6140c8143": {
+    "model": "gemini-3.5-flash-lite",
+    "explanation": "Professors don't ask students to buy gift cards",
+    "clues_found": [
+      1
+    ],
+    "feedback": "Great job spotting that gift cards are a major red flag! However, you missed that the sender's address is an outside email service, not the official university domain. Next time, always check the sender's address to see if it matches the organization they claim to represent."
+  },
+  "1e7c4c5feb6b6464": {
+    "model": "gemini-3.5-flash-lite",
+    "explanation": "He says keep it secret and that he can't talk, so I can't verify",
+    "clues_found": [
+      2
+    ],
+    "feedback": "Great job spotting that asking for secrecy and avoiding calls is a major warning sign! You missed that the email address uses an outside mail service instead of the official school domain. Next time, always check the sender's address domain to ensure it matches the organization they claim to represent."
+  },
+  "854c31a543eee84f": {
+    "model": "gemini-3.5-flash-lite",
+    "explanation": "Not a university email, and she wants pictures of the codes",
+    "clues_found": [
+      0,
+      1
+    ],
+    "feedback": "Great job noticing that the sender address isn't a university email and spotting the gift card scam! However, you missed the trick about the sender asking for secrecy and avoiding phone calls to stop you from double-checking. Next time, always check if the email tries to rush you or block you from verifying with the person directly."
+  },
+  "4a170d1e19e61205": {
+    "model": "gemini-3.5-flash-lite",
+    "explanation": "The link says nestfinder but it opens a different site",
+    "clues_found": [
+      1
+    ],
+    "feedback": "Great job spotting that the link text didn't match the actual URL! You missed that the sender asks for a deposit before you can even see the room. Next time, always check for pressure tactics like rushing you to pay upfront before seeing an apartment."
+  },
+  "2376f40e33dbc903": {
+    "model": "gemini-3.5-flash-lite",
+    "explanation": "Why would I pay a deposit for a room I haven't seen",
+    "clues_found": [
+      0
+    ],
+    "feedback": "Great job spotting that asking for a deposit before seeing the room is suspicious! However, you missed that the link text says one address (nestfinder.example) but actually leads to a different one (nestfinder-holds.example). Always double-check where links really go before clicking next time!"
+  },
+  "3fb5d863a425a7d8": {
+    "model": "gemini-3.5-flash-lite",
+    "explanation": "$650 is a normal price and they sound friendly",
+    "clues_found": [],
+    "feedback": "You noticed the friendly tone and price, but this is actually a phishing scam! The most important clue you missed is that it asks you to send a deposit before you can ever see the room in person. Scammers often use fake urgency to rush your payment. Next time, always check if a deal pressures you to pay before seeing the item."
+  },
+  "ec804dd3381e394f": {
+    "model": "gemini-3.5-flash-lite",
+    "explanation": "There's nothing to click or do, it's just an announcement",
+    "clues_found": [
+      1
+    ],
+    "feedback": "Great job noticing that the email asks for nothing and says no action is needed! You missed that the sender address and the link both use the official domain (marlow.example). Next time, always check that the sender's domain matches the links provided in the message."
+  },
+  "fd0dfd11f5c97b83": {
+    "model": "gemini-3.5-flash-lite",
+    "explanation": "seems fine",
+    "clues_found": [],
+    "feedback": "Good job getting the right verdict! However, saying it \"seems fine\" is too vague. You missed checking that the sender address and link both match the official marlow.example domain, and that it asks for no action. Next time, always list specific clues like matching domains to justify your choice."
+  },
+  "eaca453207028118": {
+    "model": "gemini-3.5-flash-lite",
+    "explanation": "2 a.m. is a weird time for maintenance",
+    "clues_found": [],
+    "feedback": "Maintenance during off-hours is actually quite common for IT teams! You missed that the sender and link both use the official 'marlow.example' domain, and the email asks for zero action. Next time, always check if the domain matches the official organization and see if they are asking you to click anything suspicious."
+  },
+  "bb33c88f651e6291": {
+    "model": "gemini-3.5-flash-lite",
+    "explanation": "The button goes to some verify-now site instead of Cloudnest",
+    "clues_found": [
+      0
+    ],
+    "feedback": "Great job spotting that the link goes to the wrong site! However, you missed that the sender's address (cloudnest-alerts.example) doesn't match the official domain. Always check both the sender address and where links actually point before clicking. Next time, inspect the sender's full email address just to be sure."
+  },
+  "c97f1799a5b12107": {
+    "model": "gemini-3.5-flash-lite",
+    "explanation": "It makes you think you're locked out so you panic and click",
+    "clues_found": [
+      2
+    ],
+    "feedback": "Great job spotting the panic tactic! You correctly noticed that it suggests you've lost access so you will click without checking (Clue 2). However, you missed that the link destination (verify-now.example) doesn't match the actual company domain (Clue 0). Next time, always hover over links to check the real web address before clicking."
+  },
+  "3b0c65dccb763203": {
+    "model": "gemini-3.5-flash-lite",
+    "explanation": "Companies send sign-in alerts all the time",
+    "clues_found": [],
+    "feedback": "It's true that companies send security alerts often, which makes these tricky! However, take a close look at the link URL (`verify-now.example`) and the sender address (`cloudnest-alerts.example`). They don't match the real company domain. Next time, always hover over links to check the actual destination before clicking."
+  },
+  "30209356d5750398": {
+    "model": "gemini-3.5-flash-lite",
+    "explanation": "It tells me to go to the app myself rather than click something",
+    "clues_found": [
+      1
+    ],
+    "feedback": "Great job noticing that the email tells you to navigate to the app yourself! You missed that the sender's address matches the company's domain (clue 0). Next time, always check that the sender address matches the official domain before trusting a message."
+  },
+  "245bb9836dc7f20c": {
+    "model": "gemini-3.5-flash-lite",
+    "explanation": "New sign-in alerts are always fake",
+    "clues_found": [],
+    "feedback": "You correctly noticed that attackers often use fake sign-in alerts. However, this email is actually safe! The most important clue you missed is that it directs you to use the app or type the official address yourself, rather than clicking a suspicious link or giving away your password. Next time, check the call-to-action: safe emails often tell you to navigate directly to the official site."
+  },
+  "5248c815758fcea7": {
+    "model": "gemini-3.5-flash-lite",
+    "explanation": "The sender is the actual cloudnest domain",
+    "clues_found": [
+      0
+    ],
+    "feedback": "Great job spotting the matching domain name! You correctly noticed that the sender's address matches the company's official domain. However, you missed that the email also instructs you to navigate to the app or type the address yourself rather than clicking a risky link. Next time, always check how the email tells you to take action—legitimate messages often avoid direct links for security."
+  },
+  "7c68dd0a07334cda": {
+    "model": "gemini-3.5-flash-lite",
+    "explanation": "marlow is spelled with an r and an n instead of an m",
+    "clues_found": [
+      0
+    ],
+    "feedback": "Great job spotting the lookalike domain with 'rn' instead of 'm' in rnarlow.example! Next time, check if the links in the email also match that fake domain. Always hover over links to inspect the actual web address before clicking. Keep up the good work!"
+  },
+  "f81e99e6d6ae9764": {
+    "model": "gemini-3.5-flash-lite",
+    "explanation": "They shouldn't need my direct deposit info over email",
+    "clues_found": [
+      2
+    ],
+    "feedback": "Great job spotting that sensitive financial info shouldn't be shared via email! However, you missed the trickiest clue: look closely at the sender address. The domain is spelled \"rnarlow\" instead of \"marlow\"—the 'r' and 'n' together are a visual trick meant to look like an 'm'. Always double-check sender domains letter by letter next time!"
+  },
+  "d5da96eff7f9e576": {
+    "model": "gemini-3.5-flash-lite",
+    "explanation": "It uses my name and comes from financial aid",
+    "clues_found": [],
+    "feedback": "It is great that you noticed the email uses your name and mentions financial aid, but those details are easy for scammers to fake! You missed the most important clue: the domain uses a lookalike trick (\"rnarlow\" instead of \"marlow\") to fool you. Next time, always check the sender's address carefully for subtle spelling tricks before trusting a message."
+  },
+  "15658e71a599f220": {
+    "model": "gemini-3.5-flash-lite",
+    "explanation": "You should never give anyone a verification code, even a friend",
+    "clues_found": [
+      0
+    ],
+    "feedback": "Great job spotting that you should never share your verification codes! You nailed the main red flag (clue 0). However, you missed that urgency clue (clue 1), where they rush you to act fast. Next time, always look for artificial time pressure like 'in the next few minutes' alongside the request for sensitive information."
+  },
+  "d7ea3a8b4685412f": {
+    "model": "gemini-3.5-flash-lite",
+    "explanation": "The address is Jordan's real one, but Jordan could have been hacked",
+    "clues_found": [
+      2
+    ],
+    "feedback": "Great job spotting that a real email address doesn't guarantee safety since the account might be compromised! You missed that the biggest red flag is the email asking you to share your private 6-digit login code. Next time, always pause when someone rushes you for sensitive security codes and verify their request through a totally different communication channel."
+  },
+  "232c50bba8fb0d94": {
+    "model": "gemini-3.5-flash-lite",
+    "explanation": "I know Jordan and we do have a group project",
+    "clues_found": [],
+    "feedback": "You recognized the project context, which is great! However, you missed that the email asks for your login code (Clue 0). A code sent to your phone is exclusively for your account, and sharing it lets someone else take over. Next time, always verify urgent requests for codes using a different communication channel, even if you know the sender."
+  },
+  "4fbd079543dbec0b": {
+    "model": "gemini-3.5-flash-lite",
+    "explanation": "The portal link is on the school's domain, and Friday is a normal deadline I could check at the office",
+    "clues_found": [
+      0,
+      1
+    ],
+    "feedback": "Great job, Sam! You correctly noticed that the link uses the school's domain and that the deadline is normal since you can verify it in person. You caught all the key details! Next time, always keep checking those sender domains and deadlines just like you did today."
+  },
+  "51b6570b477933a1": {
+    "model": "gemini-3.5-flash-lite",
+    "explanation": "It has a deadline, so it's trying to pressure me",
+    "clues_found": [],
+    "feedback": "You noticed the deadline, which is a good detail to pay attention to! However, this email is actually real. Both the sender address and the link use the official \"marlow.example\" domain. Plus, you can easily verify the deadline by visiting the Registrar in person. Next time, always check if the sender's domain matches the official organization before deciding."
+  }
+}

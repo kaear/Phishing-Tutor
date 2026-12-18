@@ -65,6 +65,14 @@ python -m scripts.evaluate --ai   # compare with the AI, takes a few minutes
 - **Precision:** of the clues it marked as noticed, how many you agreed with
 - **Recall:** of the clues you marked, how many it found
 
+### Results
+On 30 labeled samples, Gemini 3.5 Flash-Lite matched my labels on 30 of 30,
+compared with 21 of 30 for word matching.
+
+This is a small set of mostly AI-written samples, and I reviewed five of my
+labels with an AI assistant before running the test. Next step: test on
+explanations written by real players.
+
 ## See player results
 
 ```
